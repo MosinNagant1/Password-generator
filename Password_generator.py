@@ -8,9 +8,9 @@ import string
 while True:
     print(f"Нажмите Enter для генерации пароля")
 
-    aviable = list("0123456789")
+    available = list("0123456789")
     set = input("Также вы можете указать желаемую длинну пароля: ")
-    clear = ''.join(c for c in set if c in aviable)
+    clear = ''.join(c for c in set if c in available)
 
 
 
